@@ -1,23 +1,14 @@
 {
   "files": {
-    "main.css": "/portfolio-site/static/css/main.f73cdc76.css",
-    "main.js": "/portfolio-site/static/js/main.d51ab2a1.js",
-    "static/media/fontawesome-webfont.svg?v=4.7.0": "/portfolio-site/static/media/fontawesome-webfont.c1e38fd9e0e74ba58f7a.svg",
+    "main.css": "/portfolio-site/static/css/main.02b7e570.css",
+    "main.js": "/portfolio-site/static/js/main.96f71066.js",
     "static/media/Trivia.png": "/portfolio-site/static/media/Trivia.cb52b4fe1d70e0166a53.png",
     "static/media/spendwise.png": "/portfolio-site/static/media/spendwise.e72813e9f9ff3bae85d0.png",
-    "static/media/fontawesome-webfont.eot": "/portfolio-site/static/media/fontawesome-webfont.8b43027f47b20503057d.eot",
-    "static/media/fontawesome-webfont.ttf?v=4.7.0": "/portfolio-site/static/media/fontawesome-webfont.1e59d2330b4c6deb84b3.ttf",
-    "static/media/de.jpg": "/portfolio-site/static/media/de.10c622ad1b0ddc539e1e.jpg",
     "static/media/dungeone.jpg": "/portfolio-site/static/media/dungeone.8b9e310646758cfa8a51.jpg",
     "static/media/meme.jpg": "/portfolio-site/static/media/meme.3c806c2d8789c46a7e5a.jpg",
-    "static/media/fontawesome-webfont.woff?v=4.7.0": "/portfolio-site/static/media/fontawesome-webfont.f691f37e57f04c152e23.woff",
     "static/media/mysite.jpg": "/portfolio-site/static/media/mysite.2e4abda037c5381fdaef.jpg",
     "static/media/smd.jpg": "/portfolio-site/static/media/smd.8bf4a92df45d94c4c937.jpg",
-    "static/media/ttt-game.jpg": "/portfolio-site/static/media/ttt-game.fc21dfbe0b2fd56058aa.jpg",
-    "static/media/resume.pdf": "/portfolio-site/static/media/resume.5dd4da5e9fb1e2e1d465.pdf",
-    "static/media/fontawesome-webfont.woff2?v=4.7.0": "/portfolio-site/static/media/fontawesome-webfont.20fd1704ea223900efa9.woff2",
     "static/media/ltrkr.jpg": "/portfolio-site/static/media/ltrkr.e2ec51f27e50e4097924.jpg",
-    "static/media/ttt-main.jpg": "/portfolio-site/static/media/ttt-main.703da04ce1163f4528ee.jpg",
     "static/media/stats.jpg": "/portfolio-site/static/media/stats.d73696c3156f568f3bb2.jpg",
     "static/media/orbit.jpg": "/portfolio-site/static/media/orbit.1a42637a8ef0f133b729.jpg",
     "static/media/blocky.png": "/portfolio-site/static/media/blocky.bd9f729ae5f56eb97ada.png",
@@ -25,11 +16,11 @@
     "static/media/ttt.png": "/portfolio-site/static/media/ttt.c768bc1cfc1b4775a269.png",
     "static/media/hcalc.jpg": "/portfolio-site/static/media/hcalc.217c7075bdd849e6847c.jpg",
     "index.html": "/portfolio-site/index.html",
-    "main.f73cdc76.css.map": "/portfolio-site/static/css/main.f73cdc76.css.map",
-    "main.d51ab2a1.js.map": "/portfolio-site/static/js/main.d51ab2a1.js.map"
+    "main.02b7e570.css.map": "/portfolio-site/static/css/main.02b7e570.css.map",
+    "main.96f71066.js.map": "/portfolio-site/static/js/main.96f71066.js.map"
   },
   "entrypoints": [
-    "static/css/main.f73cdc76.css",
-    "static/js/main.d51ab2a1.js"
+    "static/css/main.02b7e570.css",
+    "static/js/main.96f71066.js"
   ]
 }
