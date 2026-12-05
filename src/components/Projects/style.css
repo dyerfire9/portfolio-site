@@ -1,31 +1,132 @@
-.project{
-    width: 100%;
-    min-width: 100%;
-    min-height: 80vh;
-    padding-left: 5%;
-    padding-right: 5%;
-    background: #ffffff;
-    /* #c5d0f4,#1580be */
-    background-image: linear-gradient(to right, #C7E9FB,#1580be);
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
 }
 
-.project-title {
-    font-family: 'Product Sans', sans-serif;
-    font-size: 6rem;
-}
-
-.project-container {
+.work-card {
     display: flex;
-    flex-wrap: wrap;
-    position: relative;
-    align-items: center;
-    justify-content: center;
-    padding-bottom: 60px;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 0.8rem;
 }
 
-@media screen and (max-width: 980px){
-    .project-title {
-        font-family: 'Product Sans', sans-serif;
-        font-size: 5rem;
+.work-card > img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: top;
+    background: var(--raised);
+    border-bottom: 1px solid var(--line);
+}
+
+.work-card-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.15rem;
+}
+
+.work-card h3 { font-size: 1.15rem; font-weight: 700; }
+.work-card p, .work-dialog p, .work-dialog li { color: var(--muted); }
+.work-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: auto; }
+.work-actions a, .work-dialog a { color: var(--mint); text-decoration: none; }
+.work-actions button {
+    background: none;
+    border: 0;
+    padding: 0;
+    color: var(--blue);
+}
+.work-actions :is(a, button):hover, .work-dialog a:hover { text-decoration: underline; }
+.work-archive { margin-top: 1.25rem; }
+.work-archive summary { color: var(--blue); cursor: pointer; width: fit-content; }
+.work-archive .work-grid { margin-top: 1rem; }
+.work-dialog {
+    width: min(92vw, 38rem);
+    max-height: 85vh;
+    margin: auto;
+    padding: clamp(1.15rem, 4vw, 2rem);
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 0.8rem;
+    overflow: auto;
+}
+.work-dialog::backdrop { background: #050810c9; }
+.work-dialog form { display: flex; justify-content: flex-end; margin-bottom: 0.8rem; }
+
+@media (prefers-reduced-motion: no-preference) {
+    .work-card {
+        transition: transform var(--motion-quick) var(--motion-ease),
+            border-color var(--motion-quick) var(--motion-ease);
+    }
+
+    .work-card:focus-within { border-color: var(--blue); }
+
+    .work-archive[open] > .work-grid,
+    .work-dialog[open] {
+        animation: content-enter 240ms var(--motion-ease) both;
+    }
+
+    .work-dialog[open]::backdrop {
+        animation: backdrop-enter var(--motion-quick) var(--motion-ease) both;
     }
 }
+
+@supports (overlay: auto) and (transition-behavior: allow-discrete) {
+    @media (prefers-reduced-motion: no-preference) {
+        .work-dialog {
+            opacity: 0;
+            transform: translateY(10px) scale(0.985);
+            transition: opacity 220ms var(--motion-ease),
+                transform 220ms var(--motion-ease),
+                display 220ms allow-discrete,
+                overlay 220ms allow-discrete;
+        }
+
+        .work-dialog[open] {
+            animation: none;
+            opacity: 1;
+            transform: none;
+        }
+
+        .work-dialog::backdrop {
+            background-color: transparent;
+            transition: background-color 220ms var(--motion-ease),
+                display 220ms allow-discrete,
+                overlay 220ms allow-discrete;
+        }
+
+        .work-dialog[open]::backdrop {
+            animation: none;
+            background-color: #050810c9;
+        }
+
+        @starting-style {
+            .work-dialog[open] {
+                opacity: 0;
+                transform: translateY(10px) scale(0.985);
+            }
+
+            .work-dialog[open]::backdrop { background-color: transparent; }
+        }
+    }
+}
+
+@media (hover: hover) {
+    .work-card:hover { border-color: var(--blue); }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .work-card:hover { transform: translateY(-3px); }
+}
+
+@keyframes backdrop-enter {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@media (max-width: 860px) { .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 540px) { .work-grid { grid-template-columns: 1fr; } }

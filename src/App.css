@@ -1,22 +1,160 @@
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 html {
-    scroll-behavior:smooth;
-    overflow-y: scroll;
-  }
+    color-scheme: dark;
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+}
 
-body::-webkit-scrollbar {
-    width: 0.75em;
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; background: #0b1018; line-height: 1.5; }
+h1, h2, h3, p, ul { margin-block: 0 1rem; }
+h1, h2, h3 { line-height: 1.2; }
+button { font: inherit; }
+summary { display: list-item; }
+
+.App {
+    --bg: #0b1018;
+    --surface: #131d2a;
+    --raised: #182536;
+    --line: #29394d;
+    --text: #eef4fd;
+    --muted: #adbed2;
+    --mint: #8ae9cf;
+    --blue: #a8ccff;
+    --motion-quick: 180ms;
+    --motion-enter: 360ms;
+    --motion-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+    --mono: "Cascadia Code", Consolas, monospace;
+    --content-width: min(90%, 72rem);
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Inter, system-ui, sans-serif;
 }
- 
-body::-webkit-scrollbar-track {
-    -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+
+.App :focus-visible {
+    outline: 2px solid var(--mint);
+    outline-offset: 3px;
 }
- 
-body::-webkit-scrollbar-thumb {
-  background-color: #145DA0;
+
+.App .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.68rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 0.5rem;
+    background: var(--surface);
+    color: var(--text);
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.App .button:hover { border-color: var(--blue); }
+.App .button-primary { background: var(--mint); color: #09231c; border-color: var(--mint); }
+.App .button-primary:hover { background: #aeffe8; }
+
+.App :is(.project, .timeline, .software, .education, .contact) {
+    width: var(--content-width);
+    min-width: 0;
+    min-height: 0;
+    margin-inline: auto;
+    padding: clamp(2.7rem, 6vw, 5rem) 0;
+    background: transparent;
+    color: var(--text);
+    border-bottom: 1px solid var(--line);
+    font-family: inherit;
+    scroll-margin-top: 0;
+}
+
+.App :is(.title, .software-title, #project-title, .contact-title) {
+    margin: 0 0 1.5rem;
+    font: 740 clamp(1.9rem, 4.8vw, 3.2rem)/1.15 Inter, system-ui, sans-serif;
+    letter-spacing: -0.045em;
+}
+
+.App .experience-skills li {
+    background: var(--raised);
+    color: var(--blue);
+}
+
+.history-card {
+    margin-bottom: 0.65rem;
+    border: 1px solid var(--line);
+    border-radius: 0.65rem;
+    background: var(--surface);
+}
+.history-card summary { padding: 0.95rem 1.2rem; cursor: pointer; }
+.history-card summary::marker { color: var(--mint); }
+.history-card summary strong { font-size: clamp(1rem, 2.4vw, 1.2rem); }
+.history-card summary span {
+    display: block;
+    color: var(--blue);
+    margin: 0.25rem 0 0 1rem;
+    font: 0.83rem/1.55 var(--mono);
+}
+.history-body { padding: 0 1.2rem 1rem; color: var(--muted); }
+.history-body > ul { margin-bottom: 0; }
+.history-body li { margin-bottom: 0.25rem; }
+.history-body > p { font-size: 0.88rem; }
+.App .experience-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.85rem;
+    padding: 0;
+    list-style: none;
+}
+.App .experience-skills li {
+    margin: 0;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.35rem;
+    font-size: 0.81rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .App .button, .history-card {
+        transition: background-color var(--motion-quick) var(--motion-ease),
+            border-color var(--motion-quick) var(--motion-ease);
+    }
+
+    .history-card:focus-within, .history-card[open] {
+        border-color: var(--blue);
+    }
+
+    .history-card[open] > .history-body {
+        animation: content-enter var(--motion-quick) var(--motion-ease) both;
+    }
+}
+
+@supports selector(details::details-content) and (interpolate-size: allow-keywords) {
+    @media (prefers-reduced-motion: no-preference) {
+        :is(.history-card, .work-archive)::details-content {
+            interpolate-size: allow-keywords;
+            block-size: 0;
+            opacity: 0;
+            overflow: clip;
+            transition: block-size 260ms var(--motion-ease),
+                opacity 200ms var(--motion-ease),
+                content-visibility 260ms allow-discrete;
+        }
+
+        :is(.history-card, .work-archive)[open]::details-content {
+            block-size: auto;
+            opacity: 1;
+        }
+
+        .history-card[open] > .history-body,
+        .work-archive[open] > .work-grid { animation: none; }
+    }
+}
+
+@keyframes content-enter {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .App *, .App *::before, .App *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }

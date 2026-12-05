@@ -1,6 +1,31 @@
-
+import spendwiseImage from "./images/spendwise.png";
+import cogImage from "./images/cog.jpg";
+import orbitImage from "./images/orbit.jpg";
+import smdImage from "./images/smd.jpg";
+import ltrkrImage from "./images/ltrkr.jpg";
+import viewmarsImage from "./images/viewmars.png";
+import dungeoneImage from "./images/dungeone.jpg";
+import tttImage from "./images/ttt.png";
+import mysiteImage from "./images/mysite.jpg";
+import blockyImage from "./images/blocky.png";
+import statsImage from "./images/stats.jpg";
+import hcalcImage from "./images/hcalc.jpg";
+import triviaImage from "./images/Trivia.png";
+import memeImage from "./images/meme.jpg";
 
 export const ProjectsData = [
+    {
+        title: 'SpendWise',
+        description: 'A student finance app for tracking monthly spending, upcoming bills, and scholarship deadlines.',
+        features: [
+            'Worked on the dashboard UI for monthly spending, budget progress, and upcoming deadlines.',
+            'Contributed to recurring bills and built the Scholarships page.',
+            'Centralized shared design tokens for a consistent interface.',
+            'Built as a University of Toronto team project with React, Django, and PostgreSQL.'
+        ],
+        link: 'https://github.com/dyerfire9/spendwise',
+        img: spendwiseImage
+    },
     {
         title: 'Cognitive Learning Model',
         description: 'Simulates a typing task using cognitive models with and without prior knowledge.',
@@ -10,7 +35,7 @@ export const ProjectsData = [
                    'Graphs learning curves to analyze model behavior',
                    'Technologies: Python, pyClarion, Pandas, matplotlib'],
         link: 'https://github.com/dyerfire9/cognitve-model',
-        img: 'cog.jpg'
+        img: cogImage
     },
         {
         title: 'Orbital Diagram App',
@@ -21,7 +46,7 @@ export const ProjectsData = [
                    'Color-coded categories with fixed legend panel',
                    'Technologies: React, JS, CSS'],
         link: 'https://dyerfire9.github.io/orbitals-app/',
-        img: 'orbit.jpg'
+        img: orbitImage
     },
     {
         title: 'Stock Market Dashboard',
@@ -32,7 +57,7 @@ export const ProjectsData = [
                    'Secure and encrypted data handling',
                    'Technologies: React, Express, MongoDB, Node.js'],
         link: 'https://github.com/dyerfire9/Stock-Market-Dashboard',
-        img: 'smd.jpg'
+        img: smdImage
     },
     {
         title: 'Leads & Reference Tracker',
@@ -43,7 +68,7 @@ export const ProjectsData = [
                    'Auto save function so that one can pick up where they left off',
                    'Technologies: React, JavaScript, HTML, CSS'],
         link: 'https://github.com/dyerfire9/Leads-Tracker-Chrome-Extension',
-        img: 'ltrkr.jpg'
+        img: ltrkrImage
     },
     {
         title: 'View Mars',
@@ -54,7 +79,7 @@ export const ProjectsData = [
                    'Download images separately or all together',
                    'Technologies: React, JavaScript, HTML, CSS'],
         link: 'https://github.com/dyerfire9/view-mars',
-        img: 'viewmars.png'
+        img: viewmarsImage
     },
     {
         title: 'Dungeon Escape',
@@ -64,7 +89,7 @@ export const ProjectsData = [
                    'Dynamic Editing system to test the game while editing the map',
                    'Technologies: Java'],
         link: 'https://github.com/dyerfire9/Dungeon-Escape',
-        img: 'dungeone.jpg'
+        img: dungeoneImage
     },
     {
         title: 'TicTacToe',
@@ -74,7 +99,7 @@ export const ProjectsData = [
                    'Reset function to clear board as needed',
                    'Technologies: Java, JavaScript'],
         link: 'https://github.com/dyerfire9/TicTacToe',
-        img: 'ttt.png'
+        img: tttImage
     },
     {
         title: 'Portfolio Website',
@@ -84,7 +109,7 @@ export const ProjectsData = [
                    'Optimized for both desktop & mobile browsers',
                    'Technologies: React, JavaScript, HTML, CSS'],
         link: 'https://github.com/dyerfire9/portfolio-site',
-        img: 'mysite.jpg'
+        img: mysiteImage
     },
     {
         title: 'Blocky',
@@ -94,7 +119,7 @@ export const ProjectsData = [
                    'Interactive UI & use keyboard to control',
                    'Technologies: Python'],
         link: 'https://github.com/dyerfire9/Blocky',
-        img: 'blocky.png'
+        img: blockyImage
     },
     {
         title: 'Data Analysis Portfolio',
@@ -104,7 +129,7 @@ export const ProjectsData = [
                    'Optimized for both desktop & mobile browsers',
                    'Technologies: R, tidyverse & libraries'],
         link: 'https://github.com/dyerfire9/Data-Analysis-Portfolio',
-        img: 'stats.jpg'
+        img: statsImage
     },
     {
         title: 'Handy Calculator',
@@ -114,7 +139,7 @@ export const ProjectsData = [
                    'Copy results quickly',
                    'Technologies: JavaScript, HTML, CSS'],
         link: 'https://github.com/dyerfire9/Calculator-Extension',
-        img: 'hcalc.jpg'
+        img: hcalcImage
     },
     {
         title: 'Game Collection Menu',
@@ -124,7 +149,7 @@ export const ProjectsData = [
                    'Both Mouse & Keyboard input options',
                    'Technologies: Java'],
         link: 'https://github.com/dyerfire9/Game-Menu',
-        img: 'Trivia.png'
+        img: triviaImage
     },
     {
         title: 'Random Meme Generator',
@@ -134,6 +159,6 @@ export const ProjectsData = [
                    'Both computer and mobile friendly',
                    'Technologies: React, JavaScript, HTML, CSS'],
         link: 'https://github.com/dyerfire9/Meme-Generator',
-        img: 'meme.jpg'
+        img: memeImage
     }
 ]

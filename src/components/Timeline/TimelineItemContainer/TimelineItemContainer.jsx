@@ -1,34 +1,21 @@
-import React, { Component } from "react";
-import {FontAwesomeIcon} from '@fortawesome/react-fontawesome'
-import {faCaretRight} from '@fortawesome/free-solid-svg-icons'
-import './style.css'
+export default function TimelineItemContainer({ item }) {
+    const metadata = [item.employmentType, item.location, item.workplace].filter(Boolean);
 
-class TimelineItemContainer extends Component {
-    state = { open: this.props.item.isExpanded }
-
-    handleClick = () => {
-        this.setState({ open: !this.state.open })
-    }
-
-    render() {
-        return(
-                <div className="timeline-item fade-in">
-                    <label className={`timeline-item-title ${this.state.open ? 'timeline-content-open' : 'timeline-content-closed'}`} onClick={this.handleClick}>
-                        <h3 className="timeline-item-title-title"><FontAwesomeIcon icon={faCaretRight} className={this.state.open ? 'timeline-caret-open' : 'timeline-caret-closed'}/>{this.props.item.position}, {this.props.item.company}</h3>                    
-                        <p className="timeline-item-title-date">{this.props.item.time}</p>
-                    </label>
-                    <div className={`timeline-item-content ${this.state.open ? 'timeline-content-open' : 'timeline-content-closed'}`}>
-                        <ul>
-                            {this.props.item.descriptionItems.map((item, index) => {
-                                return (
-                                    <li key={index} dangerouslySetInnerHTML={{__html: item}}></li>
-                                )
-                            })}
-                        </ul>
-                    </div>
-                </div>
-        );
-    }
+    return (
+        <details className="history-card" open={item.isExpanded}>
+            <summary>
+                <strong>{item.position}</strong>
+                <span>{item.company} · {item.time}</span>
+            </summary>
+            <div className="history-body">
+                {metadata.length > 0 && <p>{metadata.join(" · ")}</p>}
+                <ul>{item.descriptionItems.map(description => <li key={description}>{description}</li>)}</ul>
+                {item.skills?.length > 0 && (
+                    <ul className="experience-skills" aria-label="Related skills">
+                        {item.skills.map(skill => <li key={skill}>{skill}</li>)}
+                    </ul>
+                )}
+            </div>
+        </details>
+    );
 }
-
-export default TimelineItemContainer;

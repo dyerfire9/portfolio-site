@@ -1,45 +1,36 @@
-import React from "react"
+import { useState } from "react";
+import { BsGithub, BsLinkedin } from "react-icons/bs";
+import { MdEmail, MdContentCopy } from "react-icons/md";
 import "./style.css";
-import resume from './Resume/resume.pdf'
-import { BsLinkedin, BsGithub, BsArrowUpRightSquare, BsDownload, BsFillFileEarmarkPdfFill } from "react-icons/bs";
-import { MdEmail, MdContentCopy} from "react-icons/md";
-import { Fade} from "react-awesome-reveal";
 
-import { saveAs } from 'file-saver';
+const email = "abdulmannancomp@gmail.com";
 
 export default function Contact() {
-    const style1 = {color: "#145DA0", fontSize: "1.5em", verticalAlign: "middle"}
+    const [copyStatus, setCopyStatus] = useState("");
 
-    function handleClick(){
-        const tag = document.getElementById('email-text')
-        const email = 'abdulmannancomp@gmail.com'
-
-        navigator.clipboard.writeText(email)
-        tag.textContent='Copied'
-        setTimeout(() => {tag.textContent='Copy Email'}, 1000);
-    }
-
-    function saveFile(){
-        saveAs(resume, "Muhammad Abdul Mannan.pdf")
+    async function copyEmail() {
+        try {
+            await navigator.clipboard.writeText(email);
+            setCopyStatus("Email copied.");
+        } catch {
+            setCopyStatus("Could not copy email.");
+        }
     }
 
     return (
-        <div className="contact" id='contact'>
-            <Fade duration="1000" direction="up">
-                <h2 className="contact-title">Contact</h2>
-            </Fade>
-            <div className='contact-container'>
-                <Fade cascade damping={0.2}>
-                    <a className="contact-email hvr-shrink" onClick={handleClick}>
-                        <MdEmail style={style1}/> 
-                        <p id="email-text">Copy Email</p>
-                        <MdContentCopy style={style1}/>
-                    </a>
-                    <a className="contact-linkedin hvr-shrink" href="https://linkedin.com/in/abdulmannancomp/" target="_blank"><BsLinkedin style={style1}/> Linkedin <BsArrowUpRightSquare style={style1}/></a>
-                    <a className="contact-github hvr-shrink" href="https://github.com/dyerfire9/" target="_blank">< BsGithub style={style1}/> GitHub <BsArrowUpRightSquare style={style1}/></a>
-                    <a className="contact-github hvr-shrink" target="_blank" onClick={saveFile} >< BsFillFileEarmarkPdfFill style={style1}/> Resume <BsDownload style={style1}/></a>
-                </Fade>
+        <footer className="contact" id="contact" aria-labelledby="contact-title">
+            <h2 className="contact-title" id="contact-title">Contact</h2>
+            <div className="contact-email-row">
+                <a href={`mailto:${email}`}><MdEmail aria-hidden="true" /> {email}</a>
+                <button className="button" type="button" onClick={copyEmail} aria-label="Copy email address">
+                    <MdContentCopy aria-hidden="true" />
+                </button>
+                <span role="status">{copyStatus}</span>
             </div>
-        </div>
-    )
+            <div className="contact-links">
+                <a className="button" href="https://linkedin.com/in/abdulmannancomp/" target="_blank" rel="noreferrer"><BsLinkedin aria-hidden="true" /> LinkedIn</a>
+                <a className="button" href="https://github.com/dyerfire9/" target="_blank" rel="noreferrer"><BsGithub aria-hidden="true" /> GitHub</a>
+            </div>
+        </footer>
+    );
 }

@@ -1,96 +1,85 @@
-
 .home {
-    display: flex;
-    width: 100%;
-    min-height: 100vh;
-    background: transparent;
-
+    padding: clamp(3.75rem, 9vw, 8rem) 0;
+    border-bottom: 1px solid var(--line);
+    background: radial-gradient(ellipse at 80% 10%, #172b43 0%, transparent 62%);
 }
+
 .home-container {
-    align-self: flex-end;
-    margin-left: 6rem;
-    margin-bottom: 10rem;
-    color: rgb(0, 0, 0);
-    font-family: 'Product Sans', sans-serif;    
-}
-
-.home-greeting {
-    font-size: 5rem;
-    font-weight: bold;
-    color: #145DA0;
+    width: var(--content-width);
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 5rem);
 }
 
 .home-name {
-    font-size: 15rem;
-    font-weight: bold;
+    margin: 0 0 0.75rem;
+    font-size: clamp(3rem, 6.7vw, 6.75rem);
+    font-weight: 780;
+    letter-spacing: -0.075em;
+    line-height: 0.98;
 }
+
+.home-name span { color: var(--mint); }
+
+.home-role {
+    font-size: clamp(1.2rem, 2.7vw, 2rem);
+    font-weight: 650;
+    color: var(--blue);
+    line-height: 1.25;
+}
+
 .home-bio {
-    font-size: 2.2rem;
-    font-weight: normal;
-    white-space: normal;
-    word-wrap: normal;
-}
-@media screen and (max-width: 1060px) {
-    .home-name {
-        font-size: 13rem;
-        font-weight: bold;
-    }
-
+    max-width: 32rem;
+    margin-bottom: 1.75rem;
+    color: var(--muted);
+    font-size: 1.06rem;
+    line-height: 1.65;
 }
 
-@media screen and (max-width: 980px) {
-    .home-container {
-        align-self: flex-end;
-        margin-left: 2rem;
-        margin-bottom: 4rem;
-        color: rgb(0, 0, 0);
-        font-family: 'Product Sans', sans-serif;    
-    }
+.home-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
 
-    .home-greeting {
-        font-size: 4rem;
-        font-weight: bold;
-        color: #145DA0;
-    }
-    
-    .home-name {
-        font-size: 8rem;
-        font-weight: bold;
-    }
-    .home-bio {
-        font-size: 1.5rem;
-        font-weight: normal;
-        white-space: normal;
-        word-wrap: normal;
-    }
-
+.home-terminal {
+    background: #0d1521;
+    border: 1px solid var(--line);
+    border-radius: 0.85rem;
+    overflow: hidden;
+    box-shadow: 0 1.25rem 4rem #060a11a6;
+    font: 0.82rem var(--mono);
 }
 
-@media screen and (max-width: 550px) {
-    .home-container {
-        align-self: flex-end;
-        margin-left: 1rem;
-        margin-bottom: 4rem;
-        color: rgb(0, 0, 0);
-        font-family: 'Product Sans', sans-serif;    
+.home-terminal-bar {
+    padding: 0.8rem 1rem;
+    background: var(--surface);
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+}
+.home-terminal-bar span { color: var(--mint); margin-right: 0.7rem; }
+.home-terminal pre { overflow: auto; margin: 0; padding: 1.3rem 1rem; color: var(--text); font-size: inherit; }
+.home-terminal code { font-family: inherit; }
+.code-line { display: block; width: max-content; }
+.code-comment { color: var(--muted); }
+.code-keyword { color: #c0abff; }
+.code-name { color: var(--mint); }
+
+@media (prefers-reduced-motion: no-preference) {
+    .home-terminal {
+        animation: content-enter var(--motion-enter) var(--motion-ease) both;
     }
 
-    .home-greeting {
-        font-size: 3rem;
-        font-weight: bold;
-        color: #145DA0;
-        word-spacing: 100vw;
+    .code-line {
+        animation: type-code-line 490ms steps(var(--characters), end) both;
+        animation-delay: calc(var(--motion-enter) + var(--line-index) * 540ms);
     }
-    
-    .home-name {
-        font-size: 5rem;
-        font-weight: bold;
-    }
-    .home-bio {
-        font-size: 1.5rem;
-        font-weight: normal;
-        white-space: normal;
-        word-wrap: normal;
-    }
+}
 
+@keyframes type-code-line {
+    from { clip-path: inset(0 100% 0 0); }
+    to { clip-path: inset(0); }
+}
+
+@media (max-width: 760px) {
+    .home-container { grid-template-columns: 1fr; }
+    .home-terminal { max-width: 32rem; }
 }

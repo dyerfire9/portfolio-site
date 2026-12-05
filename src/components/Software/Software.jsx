@@ -1,27 +1,39 @@
-import React from "react"
-import SoftwareData from './SoftwareData'
-import SoftwareCard from './SoftwareCard/SoftwareCard'
-import { Fade} from "react-awesome-reveal";
+import { BsCloud, BsCodeSlash, BsDiagram3, BsHddStack } from "react-icons/bs";
+import softwareGroups from "./SoftwareData";
 import "./style.css";
 
+const categoryIcons = {
+    cloud: BsCloud,
+    data: BsDiagram3,
+    databases: BsHddStack,
+    development: BsCodeSlash
+};
 
-export default function Software(){
-    return(
-        <div className="software" id='software'>
-            <Fade duration="1000" direction="up">
-                <h2 className="software-title">Software & Tools</h2>
-            </Fade>
-            <div className="software-container grow">
-                <Fade cascade damping={0.005}>
+export default function Software() {
+    return (
+        <section className="software" id="software" aria-labelledby="software-title">
+            <h2 className="software-title" id="software-title">Software &amp; Tools</h2>
+            <div className="software-groups">
+                {softwareGroups.map(({ id, title, tools, focus }) => {
+                    const Icon = categoryIcons[id];
 
-                {SoftwareData.map((item, index) => {
-                        return (
-                                <SoftwareCard key={index} item={item}/>        
-                        )
-                    })}   
-                </Fade>
-         
+                    return (
+                        <article className={`software-group software-group--${id}`} key={id}>
+                            <div className="software-group-header">
+                                <span className="software-icon"><Icon aria-hidden="true" /></span>
+                                <h3>{title}</h3>
+                            </div>
+                            <ul className="software-tools" aria-label={title}>
+                                {tools.map(tool => (
+                                    <li key={tool} className={focus?.includes(tool) ? "software-tool-focus" : undefined}>
+                                        {tool}
+                                    </li>
+                                ))}
+                            </ul>
+                        </article>
+                    );
+                })}
             </div>
-        </div>
-    )
+        </section>
+    );
 }

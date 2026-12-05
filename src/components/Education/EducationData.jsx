@@ -1,17 +1,14 @@
 export const EducationData = [
     {
-        degree: 'Computer Science & Statistics',
-        school: 'University of Toronto - SG',
-        time: 'Sept 2019 - Present',
-        isExpanded: true,
+        degree: 'Bachelor of Science (B.Sc.)',
+        school: 'University of Toronto',
+        time: '2026',
+        isExpanded: false,
         descriptionItems: [                            
 
                             {
-                                title: 'Program: Computer Science',
+                                title: 'Academic areas: Computer Science, Statistics, and Cognitive Science',
                                 list: []},
-                            {
-                                title: 'Current Year: 4',
-                                list: []},                            
                             {
                                 
                                 title: 'Relevant Past Courses',

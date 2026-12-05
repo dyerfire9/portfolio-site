@@ -1,24 +1,11 @@
-import React from "react"
 import EducationItemContainer from "./EducationItemContainer/EducationItemContainer";
-import {EducationData} from "./EducationData"
-import { Fade, Slide} from "react-awesome-reveal";
-import "./style.css";
-
+import { EducationData } from "./EducationData";
 
 export default function Education() {
-
-    return(
-        <div className="education" id="education">
-            <Fade duration="1000" direction="up">
-                <h2 className="title">Education</h2>
-            </Fade>
-            <div className="education-wrapper">
-                {EducationData.map((item, index) => {
-                    return (
-                        <EducationItemContainer key={index} item={item}/>
-                    )
-                })}
-            </div>
-        </div>
-    )
+    return (
+        <section className="education" id="education" aria-labelledby="education-title">
+            <h2 className="title" id="education-title">Education</h2>
+            {EducationData.map(item => <EducationItemContainer key={item.school} item={item} />)}
+        </section>
+    );
 }

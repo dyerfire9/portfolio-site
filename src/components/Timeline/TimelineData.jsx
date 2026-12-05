@@ -1,76 +1,200 @@
 const timelineData = [
     {
-        position: 'Computer Repair & IT Support Specialist',
-        company: 'Geek Squad',
-        time: 'Nov 2023 – Present',
+        position: "Manufacturing Engineer",
+        company: "Print Geek Inc.",
+        time: "September 2026 – Present",
+        employmentType: "Contract Full-time",
+        location: "Woodbridge, Ontario, Canada",
+        workplace: "On-site",
         isExpanded: true,
-        descriptionItems: ["Conduct diagnostics, repairs, and upgrades on a wide range of devices including Windows and macOS systems, using tools such as Dell SupportAssist, Apple Diagnostics, Bash, and internal GS tools to resolve hardware faults, OS issues, and performance slowdowns.",
-                           "Resolve complex technical issues including virus removal, data recovery, OS reinstallations, and driver conflicts, while ensuring secure handling of customer data and system integrity through disk imaging and partition management (e.g., Disk Utility, Acronis).",
-                           "Advise clients on preventative maintenance and cybersecurity best practices, including password management, software patching, and Wi-Fi encryption, resulting in reduced repeat service calls and improved customer trust."
-                            ]
+        descriptionItems: [
+            "Utilize Odoo ERP to manage and track manufacturing workflows, production orders, and order fulfillment within a print-on-demand manufacturing environment.",
+            "Analyze production workflows to identify operational inefficiencies, manufacturing bottlenecks, and process improvement opportunities.",
+            "Implement process improvements to streamline manufacturing activities, minimize material waste, and enhance productivity.",
+            "Monitor production progress and identify opportunities to improve resource utilization, equipment efficiency, and turnaround times.",
+            "Collaborate with production teams to resolve operational challenges while maintaining product quality and consistency."
+        ],
+        skills: [
+            "Odoo ERP",
+            "Process Optimization",
+            "Manufacturing Operations",
+            "Continuous Improvement",
+            "Production Management",
+            "Quality Control",
+            "Root Cause Analysis"
+        ]
     },
     {
-        position: 'Full Stack Developer',
-        company: 'BK Tax Solutions Inc',
-        time: 'Nov 2023 – Aug 2024',
+        position: "Business Intelligence Analyst – Cloud & Data Analytics",
+        company: "Costco Wholesale",
+        time: "July 2025 – July 2026",
+        employmentType: "Contract Full-time",
+        location: "Canada",
+        workplace: "Hybrid",
         isExpanded: false,
-        descriptionItems: ["Spearheaded development and maintenance of the firm website, implementing <b>SEO strategies</b> that boosted customer base by <b>20%</b>",
-                           "Implemented PERN Stack (PostgreSQL, Express, React, Node) to organize client database, crafting an API and web app for secure data management, enhancing the firm’s operational efficiency.",
-                           "Delivered web dev and IT solutions to clientele, resulting in a notable <b>30%</b> increase in repeat clients for the firm."
-                            ]
+        descriptionItems: [
+            "Utilized IBM AS/400 enterprise systems to access and analyze merchandise inventory, item-level records, and retail transactional data.",
+            "Leveraged Microsoft Azure and Microsoft Fabric to support cloud-based data integration, transformation, and analytical reporting workflows.",
+            "Developed interactive Power BI dashboards to monitor retail KPIs, including inventory turnover, sales performance, stock availability, and merchandise movement.",
+            "Utilized SQL and ETL workflows to extract, aggregate, transform, and consolidate operational data from multiple enterprise sources.",
+            "Developed dimensional data models and analytical measures using Power Query and DAX to support inventory and sales reporting.",
+            "Performed data reconciliation, cleansing, and validation while supporting automated reporting and scheduled data refresh workflows.",
+            "Analyzed historical sales trends and inventory movement to identify demand patterns, replenishment opportunities, and operational inefficiencies.",
+            "Collaborated with warehouse operations and merchandising stakeholders to deliver actionable business insights."
+        ],
+        skills: [
+            "Microsoft Azure",
+            "Microsoft Fabric",
+            "Microsoft Power BI",
+            "IBM AS/400",
+            "SQL",
+            "DAX",
+            "Power Query",
+            "ETL",
+            "Data Modeling",
+            "Data Visualization",
+            "Business Intelligence",
+            "Retail Analytics"
+        ]
     },
     {
-        position: 'Full Stack Developer & IT/Data Analyst',
-        company: 'ZUMA Motors',
-        time: 'April 2023 – Sept 2023',
+        position: "Computer Systems & IT Specialist",
+        company: "Geek Squad",
+        time: "November 2023 – February 2026",
+        employmentType: "Permanent Part-time",
+        location: "Toronto, Ontario, Canada",
+        workplace: "On-site",
         isExpanded: false,
-        descriptionItems: ["Developed and maintained an inventory & CRM web solution using the MERN Stack which enabled the business to maintain its inventory & customer base in an efficient manner.",
-                           "Collected, cleaned & analyzed customer & inventory datasets through statistical techniques, resulting in a noteworthy <b>30% augmentation</b> in car sales, <b>optimized asset allocation</b>, and improved customer support",
-                           "Offered <b>IT support</b> while establishing and managing <b>Docker-based local server</b>, enhancing data integrity & facilitating secure file sharing for business data."
-                            ]
+        descriptionItems: [
+            "Diagnosed and resolved hardware, software, and operating system issues across Windows and macOS environments using Dell SupportAssist, Apple Diagnostics, Bash, and internal diagnostic tools.",
+            "Performed data recovery, system migrations, disk imaging, and partition management using Acronis and Disk Utility while maintaining data security and integrity.",
+            "Troubleshot network connectivity issues involving TCP/IP, DNS, DHCP, LAN, and wireless networks.",
+            "Conducted operating system installations, system recovery, malware removal, hardware upgrades, and performance optimization.",
+            "Communicated technical solutions and preventative maintenance recommendations to customers to support system reliability and security."
+        ],
+        skills: [
+            "Windows",
+            "macOS",
+            "Bash",
+            "Acronis",
+            "Disk Utility",
+            "Dell SupportAssist",
+            "Apple Diagnostics",
+            "Data Recovery",
+            "Data Security",
+            "Computer Networking",
+            "System Diagnostics",
+            "Technical Troubleshooting"
+        ]
     },
     {
-        position: 'Front End Developer',
-        company: 'National Society of Black Engineers (NSBE)',
-        time: 'December 2022 - February 2023',
+        position: "Data Engineer – ETL & Data Integration",
+        company: "Equinix",
+        time: "October 2023 – July 2025",
+        employmentType: "Contract Full-time",
+        location: "Markham, Ontario, Canada",
+        workplace: "Remote",
         isExpanded: false,
-        descriptionItems: ["Developed and maintained a promotional website using Javascript, HTML, and CSS while following Agile methods to ensure efficiency and user satisfaction",
-                           "Collaborated with design and marketing teams to enhance web design and incorporate their designs which improved direct web traffic by <b>20%</b>",
-                           "Spearheaded an efficient SEO campaign resulting in a <b>60%</b> organic web traffic increase and <b>top 3 web rank</b> through leveraging keyword analysis and Google Analytics",
-                           "Conducted code reviews with peers and implemented debugging solutions which optimized workflow for efficient development and higher quality code"]
+        descriptionItems: [
+            "Developed and maintained ETL pipelines to integrate data from relational databases, REST APIs, enterprise applications, and infrastructure management systems.",
+            "Utilized Python, Pandas, and SQL to process structured and semi-structured datasets supporting data center operations, infrastructure performance, and capacity utilization.",
+            "Optimized SQL queries, stored procedures, and transformation logic to improve data processing efficiency and downstream analytical performance.",
+            "Utilized Microsoft Excel, Power Query, PivotTables, and advanced formulas for data reconciliation, discrepancy analysis, and operational reporting.",
+            "Automated recurring data processing workflows and implemented data validation, exception handling, and quality checks to maintain data integrity.",
+            "Monitored ETL pipeline execution, investigated processing failures, and performed root cause analysis to support reliable data delivery.",
+            "Collaborated with data engineering and infrastructure teams to deliver integrated datasets supporting enterprise analytics and operational decision-making."
+        ],
+        skills: [
+            "Python",
+            "Pandas",
+            "SQL",
+            "Microsoft Excel",
+            "Power Query",
+            "REST APIs",
+            "ETL",
+            "Data Engineering",
+            "Data Integration",
+            "Data Pipelines",
+            "Data Quality",
+            "Workflow Automation"
+        ]
     },
     {
-        position: 'Web Application Developer',
-        company: 'Self Employed',
-        time: 'April 2022 - Present',
+        position: "Junior Data Analyst",
+        company: "Zuma Motors",
+        time: "April 2023 – September 2023",
+        employmentType: "Contract Full-time",
+        location: "Mississauga, Ontario, Canada",
+        workplace: "On-site",
         isExpanded: false,
-        descriptionItems: ["Followed the software design principles to create & maintain several web applications which <b>improved workflow by 75%</b>",
-                            "Developed 4 web apps which help users be more efficient and effective with their work. For example, built a <b>Leads & Reference Tracker</b> - with currently <b>over 250 users</b> - which allows one to save and track useful links one may need for a report or essay",
-                            "Further optimized the web applications such as Chrome Extensions, which are just a click away and <b>improved work efficiency by 70%</b>",
-                            "Other interesting web apps include: <b>Handy Calculator, Currency Converter, ViewMars</b>",
-                            "Total Downloads from all apps are: <b>500+</b>"
-                         ]
+        descriptionItems: [
+            "Collected and analyzed customer and vehicle inventory data to support automotive retail operations and business decision-making.",
+            "Developed and maintained a MongoDB-based inventory and CRM system to centralize customer and vehicle records.",
+            "Performed data organization, cleansing, and validation to maintain accurate and accessible business information.",
+            "Established a Dockerized local server environment to facilitate secure file sharing and reliable data access.",
+            "Resolved database and application-related issues to maintain data integrity and streamline internal information management."
+        ],
+        skills: [
+            "MongoDB",
+            "NoSQL",
+            "Docker",
+            "CRM",
+            "Data Analysis",
+            "Data Management",
+            "Database Development",
+            "Data Cleansing",
+            "Data Integrity"
+        ]
     },
     {
-        position: 'Web Developer',
-        company: 'Self Employed',
-        time: 'April 2019 - Present',
+        position: "Frontend Developer",
+        company: "National Society of Black Engineers (NSBE Professionals)",
+        time: "November 2022 – February 2023",
+        employmentType: "Contract Full-time",
+        location: "Toronto, Ontario, Canada",
+        workplace: "Hybrid",
         isExpanded: false,
-        descriptionItems: ["Developed and maintained websites and <b>improved UI</b> to ensure a <b>seamless user experience</b> for multiple clients",
-                           "Followed web design principles for coding standards to create <b>reliable, reusable programming assets</b>",
-                           "Tested and implemented optimizations to ensure support for all devices",
-                           "Provided bespoke graphic design services for marketing and websites which made websites unique and resulted in a <b>80% increase in responses</b>",
-                           "Experience with HTML, CSS, Javascript, React framework, Bootstrap, Adobe (Photoshop & InDesign)"]
+        descriptionItems: [
+            "Developed and maintained a responsive promotional website using JavaScript, HTML, and CSS to enhance the organization's digital presence.",
+            "Utilized Google Analytics to evaluate website traffic, user engagement, and digital performance metrics.",
+            "Conducted keyword research and implemented SEO strategies to improve organic traffic and search engine visibility.",
+            "Collaborated with design and marketing teams to translate organizational requirements into functional web solutions.",
+            "Applied Agile development methodologies to coordinate deliverables, troubleshoot technical issues, and implement website enhancements."
+        ],
+        skills: [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "Google Analytics",
+            "Web Analytics",
+            "SEO",
+            "Agile Methodologies",
+            "Frontend Development",
+            "Responsive Web Design"
+        ]
     },
     {
-        position: 'Web Development & Product Management Intern',
-        company: 'Property Spark',
-        time: 'Sept 2017 – Feb 2018',
+        position: "Web Developer & Product Management Intern",
+        company: "PropertySpark",
+        time: "September 2017 – January 2018",
+        employmentType: "Internship",
+        location: "Greater Toronto Area, Canada",
         isExpanded: false,
-        descriptionItems: ["Created over <b>35</b> blogs using JavaScript, HTML, and CSS that were read by (on average) <b>4000+</b> individuals shortly after publishing, improving lead conversion by <b>10%</b>",
-                           "Conducted over <b>50</b> market research projects in order to identify potential markets and leads which increased the overall customer base by over <b>30%</b>",
-                           "Developed landing page prototypes using React and JavaScript and had critique sessions with peers which improved code quality",
-                           "Published a blog that got the most hits in one day, in company history"]
+        descriptionItems: [
+            "Assisted with the development and maintenance of real estate marketing websites using WordPress and React.",
+            "Supported website feature development, user interface enhancements, and digital product improvements.",
+            "Conducted market research to identify real estate industry trends, customer requirements, and product opportunities.",
+            "Supported product management initiatives through research, development, and collaboration with technical and business teams."
+        ],
+        skills: [
+            "WordPress",
+            "React.js",
+            "JavaScript",
+            "Web Development",
+            "Market Research",
+            "Product Management",
+            "Product Development"
+        ]
     }
 ]
 

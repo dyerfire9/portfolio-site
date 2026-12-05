@@ -1,33 +1,53 @@
-import React from "react"
 import "./home.css";
-import { Fade } from "react-awesome-reveal";
+
+const codeLines = [
+    [{ text: "# From source data to reporting", className: "code-comment" }],
+    [
+        { text: "def", className: "code-keyword" },
+        { text: " " },
+        { text: "build_report", className: "code-name" },
+        { text: "(source):" }
+    ],
+    [{ text: "    rows = extract(source)" }],
+    [{ text: "    clean = transform(rows)" }],
+    [
+        { text: "    " },
+        { text: "return", className: "code-keyword" },
+        { text: " load(clean)" }
+    ]
+];
 
 export default function Home() {
-    const date = new Date()
-    const hours = date.getHours()
-    let greeting
-    
-    if (hours < 12) {
-        greeting = "Good Morning"
-    } else if (hours >= 12 && hours < 18) {
-        greeting = "Good Afternoon"
-    } else {
-        greeting = "Good Evening"
-    }
+    return (
+        <section className="home" aria-labelledby="home-name">
+            <div className="home-container">
+                <div>
+                    <h1 id="home-name" className="home-name">Abdul Mannan<span>.</span></h1>
+                    <p className="home-role">Data Engineer &amp;<br /> Business Intelligence Analyst</p>
+                    <p className="home-bio">
+                        I build data pipelines and turn complex datasets into dashboards and reports
+                        that help teams make decisions.
+                    </p>
+                    <div className="home-actions">
+                        <a className="button button-primary" href="#project">View Projects <span aria-hidden="true">↘</span></a>
+                    </div>
+                </div>
+                <div className="home-terminal" aria-hidden="true">
+                    <div className="home-terminal-bar"><span>● ● ●</span> pipeline.py</div>
+                    <pre><code>
+                        {codeLines.map((tokens, index) => {
+                            const text = tokens.map(token => token.text).join("");
 
-    return(
-        <div className="home">
-            <div className='home-container'>
-                <Fade duration="2000" triggerOnce='true'>
-                     <h2 className="home-greeting">{greeting}</h2>
-                </Fade>
-                <Fade duration="3000" delay='100' triggerOnce='true'>
-                    <h1 className="home-name"> I'm Abdul</h1>
-                </Fade>
-                <Fade duration="3000" delay='200' triggerOnce='true'>
-                    <p className="home-bio">I'm a Fourth Year Computer Science & Statistics Student at the University of Toronto</p>
-                </Fade>
+                            return (
+                                <span className="code-line" key={text}
+                                    style={{ "--characters": text.length, "--line-index": index }}>
+                                    {tokens.map(token => <span className={token.className} key={token.text}>{token.text}</span>)}
+                                </span>
+                            );
+                        })}
+                    </code></pre>
+                </div>
             </div>
-        </div>
-    )
+        </section>
+    );
 }
