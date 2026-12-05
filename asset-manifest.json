@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfolio-site/static/css/main.02b7e570.css",
-    "main.js": "/portfolio-site/static/js/main.96f71066.js",
+    "main.js": "/portfolio-site/static/js/main.a9f38c70.js",
     "static/media/Trivia.png": "/portfolio-site/static/media/Trivia.cb52b4fe1d70e0166a53.png",
     "static/media/spendwise.png": "/portfolio-site/static/media/spendwise.e72813e9f9ff3bae85d0.png",
     "static/media/dungeone.jpg": "/portfolio-site/static/media/dungeone.8b9e310646758cfa8a51.jpg",
@@ -17,10 +17,10 @@
     "static/media/hcalc.jpg": "/portfolio-site/static/media/hcalc.217c7075bdd849e6847c.jpg",
     "index.html": "/portfolio-site/index.html",
     "main.02b7e570.css.map": "/portfolio-site/static/css/main.02b7e570.css.map",
-    "main.96f71066.js.map": "/portfolio-site/static/js/main.96f71066.js.map"
+    "main.a9f38c70.js.map": "/portfolio-site/static/js/main.a9f38c70.js.map"
   },
   "entrypoints": [
     "static/css/main.02b7e570.css",
-    "static/js/main.96f71066.js"
+    "static/js/main.a9f38c70.js"
   ]
 }
