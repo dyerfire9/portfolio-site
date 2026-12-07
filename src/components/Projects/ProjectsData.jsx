@@ -61,12 +61,12 @@ export const ProjectsData = [
     },
     {
         title: 'Leads & Reference Tracker',
-        description: 'Leads & Reference Tracker allows you to Collect, Track and Save all your leads or references websites from across the web.',
+        description: 'Leads & Reference Tracker allows you to Collect, Track and Save all your leads or references websites from across the web with over 750 Users',
         features: ['Multiple methods of saving web links',
                    'Automatically remove duplicate links / leads',
                    'Download all leads in the form of a text file (.txt)',
                    'Auto save function so that one can pick up where they left off',
-                   'Technologies: React, JavaScript, HTML, CSS'],
+                   'Technologies: JavaScript, HTML, CSS'],
         link: 'https://github.com/dyerfire9/Leads-Tracker-Chrome-Extension',
         img: ltrkrImage
     },
