@@ -61,7 +61,7 @@ export const ProjectsData = [
     },
     {
         title: 'Leads & Reference Tracker',
-        description: 'Leads & Reference Tracker allows you to Collect, Track and Save all your leads or references websites from across the web with over 750 Users',
+        description: 'Leads & Reference Tracker allows you to Collect, Track and Save all your leads or references websites from across the web with over 2000 Users',
         features: ['Multiple methods of saving web links',
                    'Automatically remove duplicate links / leads',
                    'Download all leads in the form of a text file (.txt)',
